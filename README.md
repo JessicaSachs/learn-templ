@@ -1,4 +1,4 @@
-#Learning Templ
+# Learning Templ
 
 First, cd into hello-world. <br/> From there, convert the templ files into go code with `templ generate` <br/>
 
