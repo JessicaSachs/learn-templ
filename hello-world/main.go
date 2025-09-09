@@ -8,11 +8,10 @@ import (
 )
 
 func main() {
-	component := header("Jessica")
+	component := header("Hell World Jessica")
 
 	http.Handle("/", templ.Handler(component))
 	fmt.Println("Listening on :3000")
 	http.ListenAndServe(":3000", nil)
-
 }
 

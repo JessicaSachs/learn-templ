@@ -4,10 +4,10 @@ package main
 var greeting = "Welcome!"
 
 // templ Component
-templ header(name string) {
+templ header(heading string) {
   <header>
-    <h1>{ name }</h1>
+    <h1>{ heading }</h1>
     <h2>"{ greeting }" comes from ordinary Go code</h2>
-    @hello("Tyrese")
+    @hello("Slothy")
   </header>
 }
